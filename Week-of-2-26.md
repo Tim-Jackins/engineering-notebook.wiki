@@ -1,0 +1,1 @@
+After we got our h-bridge and altimeter working, we re-wired our other two motors to complete our wiring. In order to do this, we had to find the right GPIO pins and make sure that our website worked with these new pins.
