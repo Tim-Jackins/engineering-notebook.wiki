@@ -1,0 +1,1 @@
+We officially started planning our project on the block day of this week! Dr. Shields bought us motors that work in a mini quad-copter, so we knew that we would be able to use them on our blimp. After we had established that we had the tools needed to complete the project, we fleshed out our plan. This is shown above.
