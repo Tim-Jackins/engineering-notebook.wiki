@@ -1,0 +1,1 @@
+After all the planning we did last week, when we were about to start soldering, we realized that we had the pins backwards, so instead of redoing our whole planning, we just went for it and started. Because of a snow day, we only soldered the two long rows of pins and our transistors, but it has been going well so far.
